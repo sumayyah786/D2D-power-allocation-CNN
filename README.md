@@ -8,9 +8,11 @@ AI-Based Transmit Power Control for 5G Device-to-Device (D2D) Communication Usin
 PROJECT OVERVIEW
 
 In modern 5G networks, nearby mobile phones can talk directly to each other using Device-to-Device (D2D) links instead of sending everything through a cell tower. To save spectrum, these D2D pairs share the exact same radio frequency as regular cellular users (MUEs).
-However, sharing frequencies causes interference. If all D2D phones transmit at full power (1.0 W), they create heavy cross-talk and drain their batteries. If they transmit too weakly (0.1 W), their signal gets drowned out by background noise. Checking every possible power combination with brute-force math takes too long for a real mobile device. In this MATLAB project, I trained a Convolutional Neural Network (CNN) and a Q-Learning (Reinforcement Learning) model to automatically pick smart transmit power levels (0.1 W, 0.5 W, or 1.0 W) for 4 D2D pairs inside a 50-meter circular cell, boosting data speeds while cutting power consumption.
+However, sharing frequencies causes interference. If all D2D phones transmit at full power (1.0 W), they create heavy cross-talk and drain their batteries. If they transmit too weakly (0.1 W), their signal gets drowned out by background noise. Checking every possible power combination with brute-force math takes too long for a real mobile device.
+In this MATLAB project, I trained a Convolutional Neural Network (CNN) and a Q-Learning (Reinforcement Learning) model to automatically pick smart transmit power levels (0.1 W, 0.5 W, or 1.0 W) for 4 D2D pairs inside a 50-meter circular cell, boosting data speeds while cutting power consumption.
 
 OBJECTIVES
+
 • Build a realistic 50-meter wireless cell simulation with 3 Base Stations, 10 regular cellular users (MUEs), and 4 D2D pairs using distance path loss and Rayleigh fading.
 • Generate a 1,500-sample dataset (D2D_Dataset.mat) by finding the exact best power combination out of 81 choices (3⁴) using Shannon capacity math.
 • Train a 2D Convolutional Neural Network (CNN) to predict optimal D2D power levels directly from the 4 × 4 wireless channel gain matrix.
